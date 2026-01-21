@@ -1,0 +1,7 @@
+{
+  "name": "CeylonPath - Professional Sri Lanka Tour Guide",
+  "description": "A premium, mobile-first tourist platform for exploring Sri Lanka with professional guides, featuring AI-powered tour suggestions and WhatsApp booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
